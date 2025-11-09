@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MY CV</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+        
+        body {
+            background-color: #e0e7ff;
+            color: #333;
+            line-height: 1.6;
+            padding: 20px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+        }
+        
+        .cv-container {
+            background-color: white;
+            width: 100%;
+            max-width: 800px;
+            min-height: 1130px;
+            box-shadow: 0 0 20px rgba(0, 0, 0, 0.1);
+            border-radius: 5px;
+            overflow: hidden;
+            position: relative;
+        }
+        
+        .a4-page {
+            padding: 40px;
+            display: flex;
+            flex-direction: column;
+            height: 100%;
+        }
+        
+        header {
+            display: flex;
+            align-items: center;
+            margin-bottom: 30px;
+            border-bottom: 2px solid #1e3c72;
+            padding-bottom: 20px;
+        }
+        
+        .profile-img {
+            width: 120px;
+            height: 120px;
+            border-radius: 50%;
+            overflow: hidden;
+            border: 3px solid #1e3c72;
+            margin-left: 20px;
+        }
+        
+        .profile-img img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+        
+        .header-text {
+            flex: 1;
+        }
+        
+        h1 {
+            color: #1e3c72;
+            font-size: 2.2rem;
+            margin-bottom: 5px;
+        }
+        
+        .subtitle {
+            color: #2a5298;
+            font-size: 1.2rem;
+        }
+        
+        .content {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 30px;
+            flex: 1;
+        }
+        
+        .left-column, .right-column {
+            display: flex;
+            flex-direction: column;
+        }
+        
+        section {
+            margin-bottom: 25px;
+        }
+        
+        h2 {
+            color: #1e3c72;
+            font-size: 1.5rem;
+            margin-bottom: 15px;
+            padding-bottom: 8px;
+            border-bottom: 1px solid #eaeaea;
+        }
+        
+        .info-item {
+            margin-bottom: 12px;
+        }
+        
+        .info-label {
+            font-weight: bold;
+            color: #1e3c72;
+            margin-bottom: 5px;
+        }
+        
+        .stars {
+            color: #ffc107;
+            font-size: 1.2rem;
+            letter-spacing: 3px;
+        }
+        
+        .experience-item, .education-item {
+            margin-bottom: 15px;
+        }
+        
+        .experience-title, .education-title {
+            font-weight: bold;
+            color: #1e3c72;
+            margin-bottom: 5px;
+        }
+        
+        footer {
+            text-align: center;
+            margin-top: auto;
+            padding-top: 20px;
+            color: #666;
+            border-top: 1px solid #eaeaea;
+        }
+        
+        /* تصميم متجاوب للهواتف */
+        @media (max-width: 768px) {
+            body {
+                padding: 10px;
+            }
+            
+            .a4-page {
+                padding: 25px;
+            }
+            
+            header {
+                flex-direction: column;
+                text-align: center;
+            }
+            
+            .profile-img {
+                margin-left: 0;
+                margin-bottom: 15px;
+            }
+            
+            .content {
+                grid-template-columns: 1fr;
+                gap: 20px;
+            }
+            
+            h1 {
+                font-size: 1.8rem;
+            }
+            
+            h2 {
+                font-size: 1.3rem;
+            }
+        }
+        
+        @media (max-width: 480px) {
+            .a4-page {
+                padding: 15px;
+            }
+            
+            h1 {
+                font-size: 1.6rem;
+            }
+            
+            h2 {
+                font-size: 1.2rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="cv-container">
+        <div class="a4-page">
+            <header>
+                <div class="profile-img">
+                    <img src="https://scontent.famm3-2.fna.fbcdn.net/v/t39.30808-1/568555516_1124292863239781_6915537800616616607_n.jpg?stp=dst-jpg_s200x200_tt6&_nc_cat=100&ccb=1-7&_nc_sid=e99d92&_nc_eui2=AeGZZx51s3WynmA221tsfR_Zj7OXHgoTWiWPs5ceChNaJWGQ-7pVtQyWiRXfuPHf_Ag5Qu5xrKPj6CttGdRZdmSm&_nc_ohc=EL3b-tgP0jAQ7kNvwF9rFUp&_nc_oc=Adkr0a1Rn4-SeaWHYQWo3Lkbe9viU6IXSBThLQ3cogmBHOhQtS9VrAE9ZBLKRnRYPms&_nc_zt=24&_nc_ht=scontent.famm3-2.fna&_nc_gid=VKzxrVx6YaCnnAZP4lmZ3A&oh=00_AfgnoEZooLwGiCF0gn6Uw4EpTvd0r2YPmYGK884lV1KBAg&oe=69162D2E" alt="Profile Picture">
+                </div>
+                <div class="header-text">
+                    <h1>MY CV</h1>
+                    <p class="subtitle">Web Developer | IT Specialist</p>
+                </div>
+            </header>
+            
+            <div class="content">
+                <div class="left-column">
+                    <section class="personal-info">
+                        <h2>المعلومات الشخصية</h2>
+                        <div class="info-item">
+                            <div class="info-label">تاريخ الميلاد</div>
+                            <div>19/9/2009</div>
+                        </div>
+                        <div class="info-item">
+                            <div class="info-label">مكان الولادة</div>
+                            <div>السعودية</div>
+                        </div>
+                        <div class="info-item">
+                            <div class="info-label">مكان الإقامة</div>
+                            <div>الأردن</div>
+                        </div>
+                        <div class="info-item">
+                            <div class="info-label">سنوات الدراسة</div>
+                            <div>12 سنة</div>
+                        </div>
+                    </section>
+                    
+                    <section class="languages">
+                        <h2>اللغات</h2>
+                        <div class="info-item">
+                            <div class="info-label">اللغة العربية</div>
+                            <div class="stars">★★★★★</div>
+                        </div>
+                        <div class="info-item">
+                            <div class="info-label">اللغة الإنجليزية</div>
+                            <div class="stars">★★★★★</div>
+                        </div>
+                    </section>
+                </div>
+                
+                <div class="right-column">
+                    <section class="experience">
+                        <h2>الخبرات</h2>
+                        <div class="experience-item">
+                            <div class="experience-title">تطوير مواقع الويب</div>
+                            <p>لدي خبرة في إنشاء وتصميم مواقع الويب باستخدام التقنيات الحديثة مثل HTML, CSS, JavaScript.</p>
+                        </div>
+                    </section>
+                    
+                    <section class="education">
+                        <h2>التعليم</h2>
+                        <div class="education-item">
+                            <div class="education-title">تخصص تكنولوجيا المعلومات (IT)</div>
+                            <p>دراسة متخصصة في مجال تكنولوجيا المعلومات تشمل البرمجة، قواعد البيانات، الشبكات، وأمن المعلومات.</p>
+                        </div>
+                    </section>
+                </div>
+            </div>
+            
+            <footer>
+                <p>© 2025 جميع الحقوق محفوظة</p>
+            </footer>
+        </div>
+    </div>
+</body>
+</html>
